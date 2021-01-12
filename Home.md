@@ -1,17 +1,29 @@
-Welcome to the systemman wiki!
+# Welcome to the NcursesWindowTemplate wiki!
 
-
-systemman
-this is a Qt creator project!
+systemman this is a Qt creator project!
 
 also download Qt Creator.
 
+This is a Qt Creator Projekt for run you musst set two options.
+
+![theapp](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Bildschirmfoto_von_2020-01-05_02-07-58.png)
+
+
+# 1. the first option is shadowbuild muss off.
+
+this is while this projekt have own options into the pro file and work with a special folder set.
+
+![ShadowBuild](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/ShadowBuild.png)
+
+# 2. the second option for debugger
+
+when you need to work with threads or pthread you must set SIGSTOP options off.
 for running with thread or pthread option
 
 you musst set "handle SIGSTOP pass nostop noprint" into the Debugger option for "Locals & Expressions".
 
-TOOLS -> Options -> Debugger -> Locals & Expressions -> Debugging Helper Customization
+> TOOLS -> Options -> Debugger -> Locals & Expressions -> Debugging Helper Customization
 
-handle SIGSTOP pass nostop noprint
+> handle SIGSTOP pass nostop noprint
 
-!['//Bildschirmfoto von 2021-01-12 04-46-34.png']('//Bildschirmfoto von 2021-01-12 04-46-34.png')
+![Debugging_Helper_Customization](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Debugging_Helper_Customization.png)
