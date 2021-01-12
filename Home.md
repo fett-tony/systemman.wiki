@@ -14,4 +14,4 @@ TOOLS -> Options -> Debugger -> Locals & Expressions -> Debugging Helper Customi
 
 handle SIGSTOP pass nostop noprint
 
-![Bildschirmfoto von 2021-01-12 04-46-34.png](Bildschirmfoto von 2021-01-12 04-46-34.png)
+![./'Bildschirmfoto von 2021-01-12 04-46-34.png']('Bildschirmfoto von 2021-01-12 04-46-34.png')
