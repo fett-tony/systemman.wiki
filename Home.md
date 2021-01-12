@@ -13,3 +13,5 @@ you musst set "handle SIGSTOP pass nostop noprint" into the Debugger option for 
 TOOLS -> Options -> Debugger -> Locals & Expressions -> Debugging Helper Customization
 
 handle SIGSTOP pass nostop noprint
+
+![Bildschirmfoto von 2021-01-12 04-46-34.png](Bildschirmfoto von 2021-01-12 04-46-34.png)
