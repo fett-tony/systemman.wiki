@@ -27,3 +27,13 @@ you musst set "handle SIGSTOP pass nostop noprint" into the Debugger option for 
 > handle SIGSTOP pass nostop noprint
 
 ![Debugging_Helper_Customization](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Debugging_Helper_Customization.png)
+
+
+
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Systemman1.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Systemman2.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Systemman3.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Systemman4.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/Systemman5.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/systemman6.png)
+![systemman](https://github.com/fett-tony/NcursesWindowTemplate/blob/main/README/systemman-7.png)
